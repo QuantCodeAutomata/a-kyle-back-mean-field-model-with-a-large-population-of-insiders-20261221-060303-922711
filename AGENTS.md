@@ -15,7 +15,7 @@ trading intensity, profits, elasticities and the coercivity threshold of the ope
 ## Commands
 - Setup: `pip install -r requirements.txt`
 - Tests: `python -m pytest` (equivalently `python -m pytest -m "not market_data"`; there are no market-data tests)
-- Experiments: `python -m exp.exp1_equilibrium` ... `python -m exp.exp7_coercivity`, or `./reproduce.sh`; every experiment already runs the paper's full configuration.
+- Experiments: `python -m exp.exp1_equilibrium` ... `python -m exp.exp7_coercivity`, or `./reproduce.sh`; every experiment already runs the paper's full configuration. After experiments 2-6, `python -m exp.summarize_comparisons` writes `results/comparison_summary.csv`; numbers and verdicts in `results/RESULTS.md` must be checked by hand against new files.
 
 ## Conventions
 - Parameters only in `src/config.py`; no sys.path edits; type hints on functions.
