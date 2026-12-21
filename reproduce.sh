@@ -9,3 +9,4 @@ python -m exp.exp4_intensity
 python -m exp.exp5_profit
 python -m exp.exp6_elasticity
 python -m exp.exp7_coercivity
+python -m exp.summarize_comparisons

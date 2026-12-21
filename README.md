@@ -16,6 +16,7 @@ discretisations, so no market data is used and the `data/` package only holds an
 | 5 | Expected profit per insider (Figures 4, 5) | `exp/exp5_profit.py` |
 | 6 | Informational advantage and elasticities (Figure 6) | `exp/exp6_elasticity.py` |
 | 7 | Coercivity threshold of the operator T_N (Remark 7) | `exp/exp7_coercivity.py` |
+| - | Entry-wise comparison of all tables with the paper | `exp/summarize_comparisons.py` (run after experiments 2-6) |
 
 Layout: `src/` (library modules; all parameters in `src/config.py`), `exp/` (experiment scripts), `tests/` (pytest),
 `results/` (summary tables, static figures, `RESULTS.md`). Values transcribed from the paper's figure tables are in

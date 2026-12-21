@@ -33,6 +33,12 @@ def main() -> None:
     tab = pd.DataFrame(rows)
     tab.to_csv(RESULTS_DIR / "exp6_elasticity.csv", index=False)
 
+    dense = [{"rho": rho, "c": c, "E_A_central": elasticity_central(rho, c), "E_A_paper": p}
+             for rho in config.RHO_LIST for c, p in zip(ref.FIG6_DENSE_C, ref.FIG6_DENSE_EA[rho])]
+    dense = pd.DataFrame(dense)
+    dense["abs_diff"] = (dense["E_A_central"] - dense["E_A_paper"]).abs()
+    dense.to_csv(RESULTS_DIR / "exp6_dense_vs_paper.csv", index=False)
+
     # sign relation dJ/dc > 0 iff E_A > 1 and location of E_A = 1 on a dense c grid
     c_dense = np.geomspace(1e-3, 1e2, 61)
     cross, curves = [], {}
